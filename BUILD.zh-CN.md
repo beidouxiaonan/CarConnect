@@ -1,3 +1,9 @@
+# 当前 SD8227 0.1.19 构建
+
+运行 `./easyplay-rebuild19/build.ps1`。精确 0.1.18 基线与独立 API17 工具链输入、私下签名密钥和样本位置见 [构建说明](easyplay-rebuild19/README.zh-CN.md)。源码包包含本次自有增量及 compile-only 依赖源，不包含基础 APK、原车二进制或密钥。
+
+---
+
 # 当前 SD8227 全功能构建
 
 在根目录执行 `./build.ps1`（调用 `easyplay-sd8227-unified/build-unified.ps1`）。基于精确 0.1.17 APK叠加 SD8227 运行时加载器与启动包装；构建/测试/所有基线类审计和私有输入要求见 [模块说明](easyplay-sd8227-unified/README.md)。旧 SD8227 构建记录见 [历史文档](docs/sd8227-history/BUILD.zh-CN.md)。

@@ -1,0 +1,19 @@
+{
+  "profile": "sd8227-device-rebuild-019-test",
+  "baseSha256": "84c561306b862079da12a6c3a9831c7af30d590b90098695f5f22d73d77deb5f",
+  "apkSha256": "a63d3397255905f1203d984d0c0db8667ea25976349ee1eae88d814b4011989b",
+  "apkBytes": 7156626,
+  "versionCode": 62,
+  "minSdk": 17,
+  "changedEntries": [
+    "AndroidManifest.xml",
+    "assets/easyplay/about.html",
+    "assets/easyplay/releases.json",
+    "classes.dex",
+    "classes3.dex"
+  ],
+  "unchangedNativeAndCoreResources": true,
+  "v1Only": true,
+  "newRecoveryScope": "exact BC03 1.7.9 only; explicit user operation",
+  "hardwareValidation": "pending"
+}
