@@ -1,3 +1,13 @@
+# CarConnect 0.1.20 · SD8227 / BC03 无线恢复测试
+
+[下载测试 APK](https://github.com/beidouxiaonan/CarConnect/releases/download/v0.1.20-sd8227-spp-recovery-test/CarConnect-0.1.20-SD8227-BC03-SPPRecovery-FirstFrame30s-AllLogs-Android4.2plus-ARMv7.apk) · [发布说明](https://github.com/beidouxiaonan/CarConnect/releases/tag/v0.1.20-sd8227-spp-recovery-test) · [操作手册](easyplay-spp20/README.zh-CN.md) · [验证记录](easyplay-spp20/VERIFICATION.zh-CN.md)
+
+0.1.18 / 0.1.19 统一版可直接覆盖安装。遇到 SPP 占用，停车后打开 **无线连接、画面与音量设置 → 仅重启 CarConnect → 重启应用**，保留手机选择及设置。若仍失败，退出其他投屏后可按操作手册尝试一次普通释放。原车持续上报占用时会暂停，请在卸载或重启车机前导出全部日志。
+
+新增延迟释放复查，修正连接退出和 BC03 1.7.9 快速回连判断。Android 4.2+，ARMv7，原证书纯 V1，版本码 63。150 项主机测试通过，尚待实车验证。
+
+---
+
 # CarConnect 0.1.19 · SD8227 / BC03 完整连接重建测试
 
 [下载安装包](https://github.com/beidouxiaonan/CarConnect/releases/tag/v0.1.19-sd8227-device-rebuild-test) · [使用与适配说明](easyplay-rebuild19/README.zh-CN.md) · [本次验证](easyplay-rebuild19/VERIFICATION.zh-CN.md)
